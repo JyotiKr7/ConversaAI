@@ -1,0 +1,6 @@
+{
+  "name": "ConversaAI",
+  "description": "An intelligent, production-grade customer service and support automation platform featuring advanced AI intent recognition, semantic FAQ search, ticketing, real-time analytics, and dual admin/agent portals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

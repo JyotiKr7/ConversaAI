@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Beautiful premium cosmic dark mode overrides */
+.dark {
+  /* Set document-level colors */
+  background-color: #090d16 !important;
+  color: #f1f5f9 !important;
+  color-scheme: dark;
+}
+
+/* Sub-sidebars, cards, and primary panels maps to slate-900 in dark mode */
+.dark .bg-white {
+  background-color: #0f172a !important; /* Slate 900 */
+}
+
+/* Secondary main background wrapper maps to #090d16 in dark mode */
+.dark .bg-slate-50 {
+  background-color: #090d16 !important; /* Slate 950 */
+}
+
+/* Standard border colors maps to Slate 800/700 in dark mode */
+.dark .border-slate-100,
+.dark .border-slate-150,
+.dark .border-slate-200,
+.dark .border-slate-250,
+.dark .border-slate-300 {
+  border-color: #1e293b !important; /* Slate 800 */
+}
+
+/* Divide colors mapped to Slate 800 in dark mode */
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+
+/* General typography mapping to guarantee ideal contrast levels */
+.dark .text-slate-950 {
+  color: #ffffff !important;
+}
+
+.dark .text-slate-900 {
+  color: #f8fafc !important; /* Slate 50 */
+}
+
+.dark .text-slate-800 {
+  color: #cbd5e1 !important; /* Slate 300 */
+}
+
+.dark .text-slate-700 {
+  color: #cbd5e1 !important; /* Slate 300 */
+}
+
+.dark .text-slate-600 {
+  color: #94a3b8 !important; /* Slate 400 */
+}
+
+.dark .text-slate-500 {
+  color: #64748b !important; /* Slate 500 */
+}
+
+.dark .text-slate-400 {
+  color: #475569 !important; /* Slate 600 */
+}
+
+/* Selection mappings for active item states in dark mode */
+.dark .bg-slate-100 {
+  background-color: #1e293b !important; /* Slate 800 */
+}
+
+.dark .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+.dark .bg-indigo-50\/70 {
+  background-color: rgba(99, 102, 241, 0.12) !important;
+}
+
+.dark .text-indigo-600,
+.dark .text-indigo-700 {
+  color: #818cf8 !important; /* Indigo 400 */
+}
+
+.dark .border-indigo-100 {
+  border-color: rgba(99, 102, 241, 0.25) !important;
+}
+
+.dark .text-indigo-500 {
+  color: #a5b4fc !important; /* Indigo 300 */
+}
+
+/* Active buttons and interactive inputs */
+.dark select,
+.dark input,
+.dark textarea {
+  background-color: #1e293b !important; /* Slate 800 */
+  color: #f8fafc !important;
+  border-color: #334155 !important; /* Slate 700 */
+}
+
+.dark select option {
+  background-color: #0f172a !important; /* Slate 900 */
+  color: #f8fafc !important;
+}
+
+.dark .hover\:bg-slate-50:hover {
+  background-color: #1e293b !important;
+}
+
+.dark .hover\:bg-slate-100:hover {
+  background-color: #1e293b !important;
+}
+
+.dark .hover\:text-slate-600:hover {
+  color: #e2e8f0 !important;
+}
+
+.dark .hover\:bg-indigo-100\/30:hover {
+  background-color: rgba(99, 102, 241, 0.2) !important;
+}
+
+.dark .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+}
+
+.dark .text-amber-800,
+.dark .text-amber-700 {
+  color: #fbbf24 !important; /* Amber 400 */
+}
+
+.dark .border-amber-100 {
+  border-color: rgba(245, 158, 11, 0.2) !important;
+}
+
+.dark .bg-rose-50 {
+  background-color: rgba(244, 63, 94, 0.1) !important;
+}
+
+.dark .text-rose-600 {
+  color: #f43f5e !important;
+}
+
+.dark .border-rose-100 {
+  border-color: rgba(244, 63, 94, 0.2) !important;
+}
+
+.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+
+.dark .text-emerald-700 {
+  color: #34d399 !important;
+}
+
+.dark .border-emerald-100 {
+  border-color: rgba(16, 185, 129, 0.2) !important;
+}
